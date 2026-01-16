@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "user_id": 1,
+        "card_id": 3,
+        "quality": 4,
+        "reviewed_at": "2026-01-15T23:43:58.969211"
+    },
+    {
+        "id": 2,
+        "user_id": 5,
+        "card_id": 4,
+        "quality": 4,
+        "reviewed_at": "2026-01-15T23:52:50.727777"
+    },
+    {
+        "id": 3,
+        "user_id": 6,
+        "card_id": 5,
+        "quality": 1,
+        "reviewed_at": "2026-01-16T00:21:52.632330"
+    },
+    {
+        "id": 4,
+        "user_id": 4,
+        "card_id": 3,
+        "quality": 2,
+        "reviewed_at": "2026-01-16T13:18:38.380131"
+    },
+    {
+        "id": 5,
+        "user_id": 7,
+        "card_id": 6,
+        "quality": 4,
+        "reviewed_at": "2026-01-16T13:26:35.261358"
+    },
+    {
+        "id": 6,
+        "user_id": 7,
+        "card_id": 7,
+        "quality": 5,
+        "reviewed_at": "2026-01-16T13:26:40.455407"
+    }
+]

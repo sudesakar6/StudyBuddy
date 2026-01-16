@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "deck_id": 1,
+        "front": "Python'da liste nasıl tanımlanır?",
+        "back": "[] köşeli parantezler ile.",
+        "created_at": "2026-01-15T21:28:01.312137"
+    },
+    {
+        "id": 2,
+        "deck_id": 2,
+        "front": "python da çarpma işareti nedir?",
+        "back": "* işaretidir.",
+        "created_at": "2026-01-15T21:43:57.460527"
+    },
+    {
+        "id": 3,
+        "deck_id": 3,
+        "front": "yazdırmayı sağlayan hangi komut?",
+        "back": "print()",
+        "created_at": "2026-01-15T23:43:46.030831"
+    },
+    {
+        "id": 4,
+        "deck_id": 4,
+        "front": "1*8 kaçtır?",
+        "back": "8",
+        "created_at": "2026-01-15T23:52:39.051379"
+    },
+    {
+        "id": 5,
+        "deck_id": 5,
+        "front": "selam nedir?",
+        "back": "karşılaşma ifadesi",
+        "created_at": "2026-01-16T00:21:39.226456"
+    },
+    {
+        "id": 6,
+        "deck_id": 7,
+        "front": "2*3=?",
+        "back": "6",
+        "created_at": "2026-01-16T13:25:58.835172"
+    },
+    {
+        "id": 7,
+        "deck_id": 7,
+        "front": "9*3=?",
+        "back": "27",
+        "created_at": "2026-01-16T13:26:21.456345"
+    }
+]

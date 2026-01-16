@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "user_id": 1,
+        "name": "Python Notları",
+        "description": "Döngüler ve Listeler"
+    },
+    {
+        "id": 2,
+        "user_id": 2,
+        "name": "python ile math",
+        "description": "matematiksel işlemler"
+    },
+    {
+        "id": 3,
+        "user_id": 4,
+        "name": "Python",
+        "description": "öğrenim"
+    },
+    {
+        "id": 4,
+        "user_id": 5,
+        "name": "math",
+        "description": "çarpma"
+    },
+    {
+        "id": 5,
+        "user_id": 6,
+        "name": "türkçe",
+        "description": "anlam bilgisi"
+    },
+    {
+        "id": 6,
+        "user_id": 6,
+        "name": "math",
+        "description": "toplama"
+    },
+    {
+        "id": 7,
+        "user_id": 7,
+        "name": "math",
+        "description": "çarpma"
+    }
+]

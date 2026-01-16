@@ -1,0 +1,34 @@
+2026-01-15 23:41:00,933 - INFO - Hatalı giriş denemesi: sudeşakar
+2026-01-15 23:41:14,464 - INFO - Hatalı giriş denemesi: sudeşakar
+2026-01-15 23:41:57,052 - INFO - Yeni kullanıcı kaydı denendi: sudeşakar
+2026-01-15 23:42:11,308 - INFO - Kullanıcı giriş yaptı: sudeşakar
+2026-01-15 23:42:38,728 - INFO - Deste oluşturuldu: Python (User: 4)
+2026-01-15 23:43:46,036 - INFO - Kart eklendi Deste ID: 3
+2026-01-15 23:43:58,971 - INFO - SRS çalışması yapıldı. Kart ID: 3, Puan: 4
+2026-01-15 23:50:37,038 - INFO - Kullanıcı giriş yaptı: sudeşakar
+2026-01-15 23:51:32,262 - INFO - Oturum kapatıldı: sudeşakar
+2026-01-15 23:51:44,294 - INFO - Yeni kullanıcı kaydı denendi: hasanşakar@1
+2026-01-15 23:52:00,178 - INFO - Kullanıcı giriş yaptı: hasanşakar@1
+2026-01-15 23:52:15,071 - INFO - Deste oluşturuldu: math (User: 5)
+2026-01-15 23:52:39,058 - INFO - Kart eklendi Deste ID: 4
+2026-01-15 23:52:50,730 - INFO - SRS çalışması yapıldı. Kart ID: 4, Puan: 4
+2026-01-15 23:53:24,343 - INFO - Oturum kapatıldı: hasanşakar@1
+2026-01-16 00:19:33,703 - INFO - Yeni kullanıcı kaydı denendi: dilek@1
+2026-01-16 00:19:46,103 - INFO - Kullanıcı giriş yaptı: dilek@1
+2026-01-16 00:20:02,541 - INFO - Deste oluşturuldu: türkçe (User: 6)
+2026-01-16 00:21:39,232 - INFO - Kart eklendi Deste ID: 5
+2026-01-16 00:21:52,635 - INFO - SRS çalışması yapıldı. Kart ID: 5, Puan: 1
+2026-01-16 00:22:17,029 - INFO - Deste oluşturuldu: math (User: 6)
+2026-01-16 13:18:10,763 - INFO - Kullanıcı giriş yaptı: sudeşakar
+2026-01-16 13:18:38,399 - INFO - SRS çalışması yapıldı. Kart ID: 3, Puan: 2
+2026-01-16 13:19:21,215 - INFO - Kullanıcı giriş yaptı: mehmetşakar
+2026-01-16 13:19:49,817 - INFO - Hatalı giriş denemesi: zeynepşakar
+2026-01-16 13:25:20,107 - INFO - Yeni kullanıcı kaydı denendi: alişakar
+2026-01-16 13:25:27,201 - INFO - Kullanıcı giriş yaptı: alişakar
+2026-01-16 13:25:39,130 - INFO - Deste oluşturuldu: math (User: 7)
+2026-01-16 13:25:58,841 - INFO - Kart eklendi Deste ID: 7
+2026-01-16 13:26:21,462 - INFO - Kart eklendi Deste ID: 7
+2026-01-16 13:26:35,263 - INFO - SRS çalışması yapıldı. Kart ID: 6, Puan: 4
+2026-01-16 13:26:40,458 - INFO - SRS çalışması yapıldı. Kart ID: 7, Puan: 5
+2026-01-16 14:02:30,684 - INFO - Hatalı giriş denemesi: hasanşakar@1
+2026-01-16 14:02:56,422 - INFO - Hatalı giriş denemesi: hasanşakar@1

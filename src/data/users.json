@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "email": "sudesakar",
+        "password_hash": "1fe5eeab79dfca714ac4ce958d2ab4ff2c3252cf70376a04ffea6ed41fab2951",
+        "salt": "79f72d5a1578aa7a764e0d7f9b8a8a0c",
+        "created_at": "2026-01-15T20:56:43.117961"
+    },
+    {
+        "id": 2,
+        "email": "zeynepsakar",
+        "password_hash": "8da1d17f2b795213ad450eb775a9661b118860b1a88d94011062ff681eed1d3f",
+        "salt": "88d9f995397d7827ef008801af3aaefa",
+        "created_at": "2026-01-15T21:41:07.059276"
+    },
+    {
+        "id": 3,
+        "email": "mehmetşakar",
+        "password_hash": "1a82a7c6cc554a26d0d13f49ad46aba46d3db5506497a013be3ccaa1c0022e7a",
+        "salt": "654121fac1ee0b91cf18736d26194305",
+        "created_at": "2026-01-15T22:46:43.171317"
+    },
+    {
+        "id": 4,
+        "email": "sudeşakar",
+        "password_hash": "23d53a203a181a13a71cbb955b99c96d8bea82ae90a2d032296a5c6f1bac4150",
+        "salt": "1b0df50bd0028a304bdc88dd1bee93a4",
+        "created_at": "2026-01-15T23:41:57.049877"
+    },
+    {
+        "id": 5,
+        "email": "hasanşakar@1",
+        "password_hash": "42198264d0ca4f4e95796ce4cf2cdd5d90a8f8d6ea48ddb02d78e0f0d001ae4f",
+        "salt": "f1fc04151d7c55baf3e67edc2d1d702a",
+        "created_at": "2026-01-15T23:51:44.292565"
+    },
+    {
+        "id": 6,
+        "email": "dilek@1",
+        "password_hash": "9e12c98046a61e2f3f35d474789612a7472217c9959db36b352211c7f07bf49d",
+        "salt": "4d5611cfde99f806cb0f06f437e6d933",
+        "created_at": "2026-01-16T00:19:33.701551"
+    },
+    {
+        "id": 7,
+        "email": "alişakar",
+        "password_hash": "e55552d53a55b5f17bfe35e5d90c894d10fa3af6c05b9b2aa3d78c7418323f6c",
+        "salt": "db4e50f9bacee0cf36ca0283504378c1",
+        "created_at": "2026-01-16T13:25:20.105029"
+    }
+]
